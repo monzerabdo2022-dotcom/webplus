@@ -4,10 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ويب بلس | وكالة تطوير المواقع الإلكترونية والحلول الرقمية</title>
+    <meta name="description" content="ويب بلس وكالة تصميم مواقع إلكترونية للشركات الصغيرة: مواقع سريعة ومتجاوبة مع نظام حجز وطلبات عبر الواتساب. شاهد نماذج لصالونات ومطاعم وكافيهات ومتاجر.">
+    <meta name="theme-color" content="#080b11">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_AR">
+    <meta property="og:title" content="ويب بلس | مواقع إلكترونية للشركات الصغيرة">
+    <meta property="og:description" content="مواقع مخصصة لنشاطك التجاري مع حجز وطلبات عبر الواتساب. شاهد النماذج التفاعلية.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d4af37'/%3E%3Ctext x='32' y='46' font-size='40' font-weight='900' text-anchor='middle' fill='%23080b11' font-family='sans-serif'%3EW%3C/text%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
     <style>
+        html { scroll-padding-top: 5.5rem; }
+        .dir-ltr { direction: ltr; unicode-bidi: isolate; }
         body { font-family: 'Tajawal', sans-serif; background-color: #080b11; color: #f8fafc; scroll-behavior: smooth; }
         .gold-gradient { background: linear-gradient(135deg, #d4af37 0%, #fef08a 50%, #aa7c11 100%); }
         .gold-text { background: linear-gradient(135deg, #d4af37 0%, #fef08a 50%, #b8860b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
@@ -27,7 +36,7 @@
                     W
                 </div>
                 <div>
-                    <h1 class="text-xl font-black gold-text leading-none tracking-wide">WEBPLUS</h1>
+                    <div class="text-xl font-black gold-text leading-none tracking-wide">WEBPLUS</div>
                     <span class="text-[10px] text-slate-400 font-medium tracking-widest block mt-0.5">DIGITAL AGENCY & SOLUTIONS</span>
                 </div>
             </div>
@@ -35,15 +44,27 @@
             <div class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-300">
                 <a href="#hero" class="hover:text-amber-400 transition">الرئيسية</a>
                 <a href="#portfolio" class="hover:text-amber-400 transition">معرض الأعمال</a>
+                <a href="#process" class="hover:text-amber-400 transition">طريقة الشغل</a>
                 <a href="#contact" class="hover:text-amber-400 transition">تواصل معنا</a>
             </div>
 
             <div class="flex items-center gap-3">
                 <a href="https://wa.me/97431602857?text=مرحباً%20وكالة%20ويب%20بلس👋%0Aأود%20الاستفسار%20عن%20تصميم%20موقع%20إلكتروني" target="_blank" class="gold-gradient text-slate-950 font-extrabold px-5 py-2.5 rounded-full text-xs md:text-sm hover:scale-105 transition shadow-lg shadow-amber-500/20 flex items-center gap-2">
                     <i class="fa-brands fa-whatsapp text-base"></i>
-                    <span>تواصل معنا عبر الواتساب</span>
+                    <span class="hidden md:inline">تواصل معنا عبر الواتساب</span>
+                    <span class="md:hidden">واتساب</span>
                 </a>
+                <button id="menu-btn" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 rounded-lg border border-amber-500/30 text-amber-400 flex items-center justify-center hover:bg-slate-800 transition">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
             </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-4 pt-4 border-t border-amber-500/20 flex-col gap-1 text-sm font-semibold text-slate-200">
+            <a href="#hero" class="menu-link block py-3 px-2 rounded-lg hover:bg-slate-800 hover:text-amber-400 transition">الرئيسية</a>
+            <a href="#portfolio" class="menu-link block py-3 px-2 rounded-lg hover:bg-slate-800 hover:text-amber-400 transition">معرض الأعمال</a>
+            <a href="#process" class="menu-link block py-3 px-2 rounded-lg hover:bg-slate-800 hover:text-amber-400 transition">طريقة الشغل</a>
+            <a href="#contact" class="menu-link block py-3 px-2 rounded-lg hover:bg-slate-800 hover:text-amber-400 transition">تواصل معنا</a>
         </div>
     </nav>
 
@@ -57,7 +78,7 @@
                 نحول رؤيتك إلى <span class="gold-text">مواقع إلكترونية تفاعلية</span> تبهر عملائك
             </h1>
             <p class="text-slate-300 text-sm md:text-lg max-w-3xl mx-auto leading-relaxed mb-10">
-                ملاحظة متطلبات نشاطك التجاري وتحويلها إلى تحفة رقمية متكاملة تحتوي على نظام حجز وطلبات فورية عبر الواتساب، تصميم متجاوب، وسرعة فائقة.
+                ندرس متطلبات نشاطك التجاري أولاً، ثم نحولها إلى موقع متكامل فيه نظام حجز وطلبات فورية عبر الواتساب، وتصميم متجاوب مع كل الشاشات.
             </p>
 
             <div class="flex flex-wrap justify-center gap-4 mb-16">
@@ -85,7 +106,7 @@
             <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between p-6">
                 <div>
                     <div class="h-44 rounded-xl overflow-hidden mb-5 relative group">
-                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="صالون تجميل وسبا" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                         <span class="absolute top-3 right-3 bg-slate-900/90 text-amber-400 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">
                             <i class="fa-solid fa-scissors ml-1"></i> صالون تجميل وسبا
                         </span>
@@ -104,7 +125,7 @@
             <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between p-6">
                 <div>
                     <div class="h-44 rounded-xl overflow-hidden mb-5 relative group">
-                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" alt="كافيه ومقهى مختص" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                         <span class="absolute top-3 right-3 bg-slate-900/90 text-amber-400 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">
                             <i class="fa-solid fa-mug-hot ml-1"></i> كافيه ومقهى مختص
                         </span>
@@ -123,7 +144,7 @@
             <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between p-6">
                 <div>
                     <div class="h-44 rounded-xl overflow-hidden mb-5 relative group">
-                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80" alt="مطعم برجر ووجبات سريعة" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                         <span class="absolute top-3 right-3 bg-slate-900/90 text-amber-400 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">
                             <i class="fa-solid fa-burger ml-1"></i> مطعم ووجبات سريعة
                         </span>
@@ -142,7 +163,7 @@
             <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between p-6">
                 <div>
                     <div class="h-44 rounded-xl overflow-hidden mb-5 relative group">
-                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover group-hover:scale-110 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="مخبز وحلويات" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                         <span class="absolute top-3 right-3 bg-slate-900/90 text-amber-400 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">
                             <i class="fa-solid fa-cake-candles ml-1"></i> مخبز وحلويات
                         </span>
@@ -161,7 +182,7 @@
             <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between p-6">
                 <div>
                     <div class="h-44 rounded-xl overflow-hidden mb-5 relative group">
-                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover group-hover:scale-110 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="صالون حلاقة رجالي" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                         <span class="absolute top-3 right-3 bg-slate-900/90 text-amber-400 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">
                             <i class="fa-solid fa-user-ninja ml-1"></i> صالون حلاقة رجالي VIP
                         </span>
@@ -180,7 +201,7 @@
             <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between p-6">
                 <div>
                     <div class="h-44 rounded-xl overflow-hidden mb-5 relative group">
-                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-cover group-hover:scale-110 transition duration-500">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80" alt="متجر أزياء وملابس" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
                         <span class="absolute top-3 right-3 bg-slate-900/90 text-amber-400 text-xs font-bold px-3 py-1 rounded-full border border-amber-500/30">
                             <i class="fa-solid fa-shirt ml-1"></i> متجر أزياء وملابس
                         </span>
@@ -198,14 +219,83 @@
         </div>
     </section>
 
+    <!-- Process Section -->
+    <section id="process" class="py-20 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-14">
+            <span class="gold-text text-sm font-bold uppercase tracking-widest">طريقة الشغل</span>
+            <h2 class="text-3xl md:text-5xl font-black mt-2 text-white">من فكرتك إلى موقع جاهز في خمس خطوات</h2>
+            <p class="text-slate-400 text-xs md:text-sm mt-3">نبدأ بفهم نشاطك التجاري قبل التصميم، لأن الموقع الناجح يبدأ من احتياجك أنت</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-10">
+            <div class="glass-card p-6 rounded-2xl border border-slate-800 text-center relative">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full gold-gradient text-slate-950 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-comments"></i>
+                </div>
+                <span class="gold-text text-xs font-bold">الخطوة 1</span>
+                <h3 class="text-white font-black text-base mt-1 mb-2">التواصل والاستشارة</h3>
+                <p class="text-slate-400 text-xs leading-relaxed">نتعرف على نشاطك وهدفك من الموقع في استشارة مجانية.</p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl border border-slate-800 text-center relative">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full gold-gradient text-slate-950 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                </div>
+                <span class="gold-text text-xs font-bold">الخطوة 2</span>
+                <h3 class="text-white font-black text-base mt-1 mb-2">جمع المتطلبات</h3>
+                <p class="text-slate-400 text-xs leading-relaxed">نبدأ من منتجاتك وخدماتك، ونحدد معك المواصفات المطلوبة للموقع.</p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl border border-slate-800 text-center relative">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full gold-gradient text-slate-950 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-pen-ruler"></i>
+                </div>
+                <span class="gold-text text-xs font-bold">الخطوة 3</span>
+                <h3 class="text-white font-black text-base mt-1 mb-2">التصميم والتنفيذ</h3>
+                <p class="text-slate-400 text-xs leading-relaxed">نبني الموقع بهوية عملك ومنتجاتك، مع الربط بالواتساب.</p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl border border-slate-800 text-center relative">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full gold-gradient text-slate-950 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                </div>
+                <span class="gold-text text-xs font-bold">الخطوة 4</span>
+                <h3 class="text-white font-black text-base mt-1 mb-2">المراجعة والتعديل</h3>
+                <p class="text-slate-400 text-xs leading-relaxed">تجرب الموقع وترسل ملاحظاتك، ونعدّل عليها.</p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl border border-slate-800 text-center relative">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full gold-gradient text-slate-950 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-rocket"></i>
+                </div>
+                <span class="gold-text text-xs font-bold">الخطوة 5</span>
+                <h3 class="text-white font-black text-base mt-1 mb-2">التسليم والنشر</h3>
+                <p class="text-slate-400 text-xs leading-relaxed">ننشر الموقع ونسلمه لك جاهزاً للعمل.</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4 max-w-3xl mx-auto">
+            <div class="glass-card p-5 rounded-2xl border border-amber-500/20 flex items-start gap-4">
+                <i class="fa-solid fa-clock text-amber-400 text-xl mt-1"></i>
+                <div>
+                    <h3 class="text-white font-bold text-sm mb-1">مدة التسليم</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">تُحدَّد حسب نوع الموقع والمواصفات المطلوبة.</p>
+                </div>
+            </div>
+            <div class="glass-card p-5 rounded-2xl border border-amber-500/20 flex items-start gap-4">
+                <i class="fa-solid fa-tag text-amber-400 text-xl mt-1"></i>
+                <div>
+                    <h3 class="text-white font-bold text-sm mb-1">السعر</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">يُحدَّد عند التواصل حسب احتياجك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact & Direct Call Section -->
     <section id="contact" class="py-20 px-4 max-w-5xl mx-auto">
         <div class="glass-card p-8 md:p-12 rounded-3xl border border-amber-500/30 text-center relative overflow-hidden">
             <div class="relative z-10">
                 <span class="gold-text font-bold text-xs md:text-sm uppercase tracking-widest block mb-2">جاهز لنقل مشروعك للمستوى التالي؟</span>
-                <h2 class="text-3xl md:text-5xl font-black text-white mb-6">احصل على موقعك الإلكتروني الخاص خلال 48 ساعة</h2>
+                <h2 class="text-3xl md:text-5xl font-black text-white mb-6">ابدأ الآن واحصل على موقعك الإلكتروني الخاص</h2>
                 <p class="text-slate-300 text-sm md:text-base max-w-2xl mx-auto mb-10 leading-relaxed">
-                    نقدم لك موقعاً مخصصاً بالكامل لهوية عملك التجارية مع ربط كامل بالواتساب وسرعة أداء فائقة. تواصل معنا الآن لبدء استشارتك المجانية.
+                    نقدم لك موقعاً مخصصاً بالكامل لهوية عملك التجارية مع ربط كامل بالواتساب. تواصل معنا الآن لبدء استشارتك المجانية ومعرفة المدة والسعر المناسبين لنوع موقعك.
                 </p>
 
                 <div class="flex flex-wrap justify-center items-center gap-4">
@@ -234,5 +324,22 @@
         <p>© 2026 جميع الحقوق محفوظة | وكالة <span class="gold-text font-bold">WEBPLUS</span> للتطوير والحلول الرقمية</p>
     </footer>
 
+    <script>
+        (function () {
+            var btn = document.getElementById('menu-btn');
+            var menu = document.getElementById('mobile-menu');
+            function setOpen(open) {
+                menu.classList.toggle('hidden', !open);
+                menu.classList.toggle('flex', open);
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                btn.setAttribute('aria-label', open ? 'إغلاق القائمة' : 'فتح القائمة');
+                btn.firstElementChild.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+            }
+            btn.addEventListener('click', function () { setOpen(menu.classList.contains('hidden')); });
+            document.querySelectorAll('.menu-link').forEach(function (a) {
+                a.addEventListener('click', function () { setOpen(false); });
+            });
+        })();
+    </script>
 </body>
 </html>
